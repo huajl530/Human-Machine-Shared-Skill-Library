@@ -1,0 +1,56 @@
+{
+  "gemini_key": "",
+  "qwen_key": "sk-bd8ea244484445ff",
+  "tg_id": "123456789",
+  "tg_token": "803489145449ncn4444",
+  "commands": [
+    {
+      "keyword": "画",
+      "script": "gemini_draw.py"
+    },
+    {
+      "keyword": "截图",
+      "script": "screen_shot.py"
+    },
+    {
+      "keyword": "搜索",
+      "script": "search_agent.py"
+    },
+    {
+      "keyword": "功能5",
+      "script": "screen_shot.py"
+    },
+    {
+      "keyword": "创建新文件夹名",
+      "script": "创建新文件夹.py"
+    },
+    {
+      "keyword": "创建新文件名",
+      "script": "创建新文件.py"
+    },
+    {
+      "keyword": "改代码",
+      "script": "改代码.py"
+    },
+    {
+      "keyword": "备份",
+      "script": "backup.py"
+    },
+    {
+      "keyword": "列目录",
+      "script": "liemulu.py"
+    },
+    {
+      "keyword": "读取",
+      "script": "duqu.py"
+    },
+    {
+      "keyword": "安全监管名单",
+      "script": "security_config.json"
+    },
+    {
+      "keyword": "可插拔式架构",
+      "script": "security_guard.js"
+    }
+  ]
+}

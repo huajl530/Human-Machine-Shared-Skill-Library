@@ -1,0 +1,16 @@
+{
+  "allowedScripts": [
+    "gemini_draw.py", "screen_shot.py", "search_agent.py", "mini_claw.py",
+    "backup.py", "创建新文件夹.py", "创建新文件.py",
+    "改代码2.py", "beauty_word.py", "beauty_xlsx.py", "beauty_pptx.py",
+    "convert_to_pdf.py", "keywords.py", "auto_catcher.py", "smart_patch.py"
+, "intel_worker.py","读取", "print", "text.txt", "grok.py", "crawl_grok_logic.py", "", ""
+  ],
+  "allowedBaseDirOnly": true,
+  "blockedKeywordsInArgs": [
+    "security_config", "security_guard", "副本", "copy", "rm", "del", 
+    "format", "shutdown", "reboot", "powershell", "cmd", "ai_tool22副本.py", "reg"
+  ],
+  "maxExecutionTimeMs": 30000,
+  "maxArgLength": 500
+}
